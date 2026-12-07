@@ -35,13 +35,12 @@
         <p>${mensagem}</p>
     </c:if>
         
-    <%-- Redireciona para o caminho fixo após 1.8 segundos --%>
-    <c:if test="${sucessoLogin}">
-        <script>
-            setTimeout(function() {
-                window.location.href = "/ConsultorioMariaFernandaMariane/menu2.jsp";
-            }, 1800);
-        </script>
-    </c:if>
+   <c:if test="${sucessoLogin}">
+    <script>
+        setTimeout(function() {
+            window.location.href = "${pageContext.request.contextPath}/menu2.jsp";
+        }, 1800);
+    </script>
+</c:if>
 </body>
 </html>
