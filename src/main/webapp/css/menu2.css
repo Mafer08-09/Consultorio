@@ -1,0 +1,191 @@
+.menu2{
+
+    background-image:url("../img/menu2.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+
+    color:#35453b;
+
+}
+
+
+/* texto no topo */
+
+.subtitulo{
+
+    color:#35453b;
+    font-size:32px;
+    font-weight:bold;
+
+    margin-top:40px;
+
+}
+
+
+
+/* área dos cards */
+
+.container{
+
+    min-height:80vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+}
+
+
+
+.row{
+
+    margin-top:100px;
+
+}
+
+
+
+/* cards */
+
+.caixa{
+
+    background:#edf4ec;
+
+    height:220px;
+
+    border-radius:25px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    color:#35453b;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+
+    transition:0.3s;
+}
+
+
+
+.caixa:hover{
+
+    transform:scale(1.05);
+
+    background:#dcebd9;
+
+}
+
+
+
+.caixa img{
+
+    width:90px;
+    height:90px;
+
+    object-fit:contain;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.caixa span{
+
+    font-size:22px;
+    font-weight:bold;
+
+}
+
+
+
+/* botão voltar */
+
+.voltar{
+
+    position:fixed;
+
+    left:35px;
+    bottom:35px;
+
+    width:85px;
+    height:85px;
+
+    border-radius:50%;
+
+    background:#4b8b69;
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:55px;
+    font-weight:bold;
+
+    line-height:1;
+    padding-bottom:8px;
+
+    text-decoration:none;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+
+}
+
+.voltar:hover{
+
+    background:#4b8b69;
+
+    transform:scale(1.1);
+
+}
+
+
+
+
+@media(max-width:768px){
+
+    .subtitulo{
+
+        font-size:25px;
+
+    }
+
+
+    .caixa{
+
+        height:180px;
+
+    }
+
+
+    .caixa img{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+
+    .voltar{
+
+    width:60px;
+    height:60px;
+
+    font-size:35px;
+
+    left:20px;   /* esquerda */
+    bottom:20px;
+
+}
+
+}

@@ -1,0 +1,42 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 12 de mar de 2026, 13:18:02
+    Author     : 16291070693
+*/
+nav ul{
+    list-style-type: none;
+    padding: 10px;
+    margin: 0;
+    background-color: #457e5b;
+    display: flex;
+    justify-content: space-around;
+}
+
+
+nav ul li{
+    display: block;
+}
+
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: #ccc; /*cor de texto dos links ao passar o mouse*/
+}
+
+.menu1{
+    color: #99ff99;
+}
+
+
+.monsieur-la-doulaise-regular {
+  font-family: "Monsieur La Doulaise", cursive;
+  font-weight: 400;
+  font-style: normal;
+}

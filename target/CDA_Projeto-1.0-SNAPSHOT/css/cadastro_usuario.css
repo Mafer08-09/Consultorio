@@ -1,0 +1,239 @@
+/* ==========================================================================
+   CONFIGURAÇÃO GERAL E FUNDO DA PÁGINA
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("../img/cadastro.png");
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: #35453b;
+    margin: 0;
+    padding: 0;
+}
+
+/* ==========================================================================
+   MENU SUPERIOR (OCUPANDO TODO O ESPAÇO E DISTRIBUÍDO IGUALMENTE)
+   ========================================================================== */
+nav, .menu, ul.menu, header nav {
+    width: 100%;
+    background-color: #35453b;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul, .menu ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+nav ul li, .menu ul li {
+    flex: 1;
+    text-align: center;
+}
+
+nav ul li a, .menu ul li a, .menu a {
+    display: block;
+    padding: 12px 0;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover, .menu ul li a:hover, .menu a:hover {
+    background-color: #4b8b69;
+}
+
+/* ==========================================================================
+   TÍTULO PRINCIPAL (IGUAL À TELA DE AVALIAÇÃO FÍSICA)
+   ========================================================================== */
+h1 {
+    text-align: center;
+    color: #35453b;
+    font-size: 45px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* ==========================================================================
+   CARD PRINCIPAL DO FORMULÁRIO DE CADASTRO
+   ========================================================================== */
+form[name="cadastro"]:not(table form), #formCadastro {
+    width: 70%;
+    max-width: 800px;
+    margin: 20px auto;
+    background: #edf4ec;
+    padding: 35px 40px;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Parágrafos e Linhas do Formulário */
+form[name="cadastro"] p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Rótulos (Labels) */
+label {
+    display: inline-block;
+    width: 180px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #35453b;
+}
+
+/* Inputs de Texto e Senha */
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    width: 60%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #b8cdbb;
+    font-size: 16px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid #4b8b69;
+}
+
+/* ==========================================================================
+   BOTÕES (SALVAR E CANCELAR)
+   ========================================================================== */
+.botoes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+input[type="submit"],
+button,
+.btn-cancelar {
+    background: #4b8b69;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover,
+button:hover,
+.btn-cancelar:hover {
+    background: #35453b;
+}
+
+/* ==========================================================================
+   TABELA DE LISTAGEM DE USUÁRIOS
+   ========================================================================== */
+.tabela-scroll {
+    width: 85%;
+    margin: 30px auto;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+table th {
+    background: #35453b;
+    color: white;
+    padding: 10px;
+    font-size: 15px;
+}
+
+table td {
+    padding: 8px 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+table tr:hover {
+    background: #edf4ec;
+}
+
+table button {
+    padding: 6px 15px;
+    font-size: 14px;
+    border-radius: 20px;
+}
+
+.mensagem-alerta {
+    text-align: center;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 12px 20px;
+    background-color: #edf4ec;
+    color: #35453b;
+    border: 2px solid #4b8b69;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE
+   ========================================================================== */
+@media(max-width: 768px) {
+    form[name="cadastro"]:not(table form) {
+        width: 90%;
+        padding: 20px;
+    }
+
+    form[name="cadastro"] p {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    label {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    select {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+}

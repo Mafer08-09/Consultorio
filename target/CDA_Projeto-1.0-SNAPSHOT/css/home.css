@@ -1,0 +1,137 @@
+body {
+  background-image: url("../img/menu2.png");
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f3f8f1;
+    color:#333;
+    margin:0;
+}
+/* TÍTULO PRINCIPAL */
+.banner-titulo {
+    text-align:center;
+    padding:50px 20px 30px;
+}
+.banner-titulo h1 {
+    color:#3f7658;
+    font-size:45px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+.linha-verde {
+    width:130px;
+    height:5px;
+    background:#78ad85;
+    margin:auto;
+    border-radius:20px;
+}
+/* QUEM SOMOS */
+.quem-somos {
+    background:white;
+    width:85%;
+    margin:30px auto;
+    padding:45px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+.quem-somos h2 {
+    text-align:center;
+    color:#3f7658;
+    font-size:34px;
+    margin-bottom:30px;
+}
+#text1 {
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 30px;
+    text-align: left;
+    font-size: 20px;
+    line-height: 1.8;
+}
+.botao-inicio{
+    font-size: 28px;
+    font-weight: bold;
+    min-width: 220px;
+    margin: 100px;
+}
+/* CARDS DO CARROSSEL */
+.card-servico {
+    width:500px;
+    margin:auto;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(63,118,88,0.25);
+}
+.card-servico img {
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+.descricao-card {
+    padding:30px;
+    text-align:center;
+}
+.descricao-card h3 {
+    color:#3f7658;
+    font-size:27px;
+    font-weight:bold;
+}
+.descricao-card p {
+    color:#555;
+    font-size:18px;
+}
+/* BOTÕES */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color:#3f7658;
+    border-radius:50%;
+    padding:20px;
+}
+#carouselServicos{
+    position: relative;
+}
+.botao-menu { 
+    position: absolute; 
+    right: -50px; 
+    top: 75%; 
+    transform: translateY(-50%); 
+    
+    background: #4b8b69; 
+    color: white; 
+    text-decoration: none; 
+    
+    padding: 20px 35px;       /* deixa o botão maior */
+    border-radius: 35px; 
+    
+    font-size: 22px;          /* texto maior */
+    font-weight: bold; 
+    
+    min-width: 220px;         /* largura mínima */
+    text-align: center;
+    
+    box-shadow: 0 5px 15px rgba(0,0,0,.25); 
+    transition: .3s; 
+}
+.botao-menu:hover{
+    background: #35453b;
+    color: white;
+}
+@media(max-width:768px){
+    .banner-titulo h1 {
+        font-size:32px;
+    }
+    .quem-somos {
+        width:90%;
+        padding:25px;
+    }
+    #text1 {
+        font-size:17px;
+    }
+    .card-servico {
+        width:90%;
+    }
+    .card-servico img {
+        height:220px;
+    }
+}

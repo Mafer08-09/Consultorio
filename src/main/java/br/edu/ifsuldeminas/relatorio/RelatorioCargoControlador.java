@@ -1,0 +1,35 @@
+
+package br.edu.ifsuldeminas.relatorio;
+
+import br.edu.ifsuldeminas.consultoriomariafernandamariane.modelo.dao.CargoDao;
+import br.edu.ifsuldeminas.consultoriomariafernandamariane.modelo.entidade.Cargo;
+import br.edu.ifsuldeminas.consultoriomariafernandamariane.servico.WebConstantes;
+
+import jakarta.servlet.ServletException;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+
+import java.io.IOException;
+import java.util.List;
+
+@WebServlet(WebConstantes.BASE_PATH + "/RelatorioCargoControlador")
+public class RelatorioCargoControlador extends HttpServlet {
+
+    private CargoDao cargoDAO = new CargoDao();
+
+    @Override
+    protected void doGet(
+            HttpServletRequest request,
+            HttpServletResponse response)
+            throws ServletException, IOException {
+
+        List<Cargo> cargos = cargoDAO.buscarTodosCargos();
+
+        RelatorioCargoExcel relatorio =
+                new RelatorioCargoExcel(cargos);
+
+        relatorio.gerarRelatorio(response);
+    }
+}

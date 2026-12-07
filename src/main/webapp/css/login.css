@@ -1,0 +1,163 @@
+/* ==========================================================================
+   CONFIGURAÇÃO GERAL E FUNDO DA PÁGINA
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("../img/cadastro.png");
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: #35453b;
+    margin: 0;
+    padding: 0;
+}
+
+/* ==========================================================================
+   MENU NA PARTE SUPERIOR (OCUPANDO TODO O ESPAÇO E DISTRIBUÍDO)
+   ========================================================================== */
+/* Supondo uma estrutura <nav class="menu"><ul><li><a href="...">...</a></li></ul></nav> 
+   ou links diretos no menu.jsp */
+nav, .menu, ul.menu, header nav {
+    width: 100%;
+    background-color: #35453b;
+    margin: 0;
+    padding: 0;
+    position: top;
+    top: 0;
+    left: 0;
+}
+
+nav ul, .menu ul {
+    display: flex;
+    justify-content: space-between; /* Distribui as palavras igualmente na barra */
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+nav ul li, .menu ul li {
+    flex: 1; /* Força cada item a ocupar exatamente a mesma largura */
+    text-align: center;
+}
+
+nav ul li a, .menu ul li a, .menu a {
+    display: block;
+    padding: 12px 0;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover, .menu ul li a:hover, .menu a:hover {
+    background-color: #4b8b69; /* Verde destaque ao passar o mouse */
+}
+
+/* ==========================================================================
+   CARD PRINCIPAL DO FORMULÁRIO DE LOGIN
+   ========================================================================== */
+#cadastroForm, form[name="cadastro"] {
+    width: 90%;
+    max-width: 450px;
+    margin: 60px auto 20px auto;
+    background: #edf4ec;
+    padding: 35px 30px;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Rótulos (Labels) */
+#cadastroForm label {
+    display: block;
+    width: 100%;
+    font-size: 18px;
+    font-weight: bold;
+    color: #35453b;
+    margin-bottom: 8px;
+}
+
+/* Parágrafos de espaçamento dos campos */
+#cadastroForm p {
+    margin-bottom: 20px;
+}
+
+/* Inputs de Texto e Senha */
+#cadastroForm input[type="text"],
+#cadastroForm input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #b8cdbb;
+    font-size: 16px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+#cadastroForm input[type="text"]:focus,
+#cadastroForm input[type="password"]:focus {
+    outline: none;
+    border: 2px solid #4b8b69;
+}
+
+/* ==========================================================================
+   BOTÃO ENTRAR / LOGIN
+   ========================================================================== */
+#cadastroForm input[type="submit"] {
+    width: 100%;
+    background: #4b8b69;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+#cadastroForm input[type="submit"]:hover {
+    background: #35453b;
+}
+
+/* ==========================================================================
+   LINK "CADASTRAR USUÁRIO" E MENSAGENS
+   ========================================================================== */
+p:has(> a[href*="CadastroUsuario"]) {
+    text-align: center;
+    margin-top: 15px;
+}
+
+a {
+    color: #4b8b69;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #35453b;
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE
+   ========================================================================== */
+@media (max-width: 768px) {
+    nav ul, .menu ul {
+        flex-direction: column;
+    }
+    
+    #cadastroForm, form[name="cadastro"] {
+        width: 90%;
+        padding: 25px 20px;
+    }
+}

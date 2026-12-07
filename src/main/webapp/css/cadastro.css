@@ -1,0 +1,392 @@
+ /*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 2 de jul de 2026, 13:22:52
+    Author     : 15644256650
+*/
+
+/* Fundo das páginas de cadastro */
+body{
+
+    background-image: url("../img/cadastro.png");
+    background-size: cover;
+    background-attachment: fixed;
+
+    font-family: Arial, sans-serif;
+    color:#35453b;
+
+}
+
+
+/* Título */
+h1{
+
+    text-align:center;
+    color:#35453b;
+
+    font-size:45px;
+
+    margin-top:40px;
+
+    font-weight:bold;
+
+}
+
+
+h2{
+
+    text-align:center;
+
+    color:#4b8b69;
+
+}
+
+
+
+/* CARD PRINCIPAL DO CADASTRO */
+form[name="cadastro"]:not(table form){
+
+    width:70%;
+
+    margin:20px auto;
+
+    background:#edf4ec;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+.tabela-scroll{
+
+    width:85%;
+
+    margin:30px auto;
+
+    overflow-x:auto;
+
+}
+
+
+.tabela-scroll table{
+
+    width:100%;
+
+    min-width:900px;
+
+}
+
+
+/* Labels */
+
+label{
+
+    display:inline-block;
+
+    width:180px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    color:#35453b;
+
+}
+
+
+
+/* Inputs */
+
+input[type="text"],
+input[type="number"],
+textarea{
+
+    width:60%;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    border:1px solid #b8cdbb;
+
+    font-size:16px;
+
+}
+
+
+
+textarea{
+
+    height:100px;
+
+    resize:none;
+
+}
+
+
+
+input:focus,
+textarea:focus{
+
+    outline:none;
+
+    border:2px solid #4b8b69;
+
+}
+
+
+
+/* Botões Salvar e Cancelar */
+
+.botoes{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:40px; /* espaço entre os botões */
+
+    width:100%;
+
+    margin:25px auto;
+
+}
+
+
+/* Botão Cancelar */
+.c1 input{
+
+    margin-top:30px;
+
+    color:white;
+
+    background-color:#35453b;
+
+    border-radius:10px;
+
+    font-size:20px;
+
+    margin-left:10px;
+
+    width:120px;
+
+    height:40px;
+
+}
+
+
+/* Botão Salvar */
+.s1 input{
+
+    margin-top:30px;
+
+    color:white;
+
+    background-color:#35453b;
+
+    border-radius:10px;
+
+    font-size:20px;
+
+    margin-left:40%;
+
+    width:120px;
+
+    height:40px;
+
+}
+
+
+
+/* Todos os botões */
+
+input[type="submit"],
+button{
+
+    background:#4b8b69;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 25px;
+
+    border-radius:25px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+input[type="submit"]:hover,
+button:hover{
+
+    background:#35453b;
+
+}
+
+
+
+/* TABELA */
+
+table{
+
+    width:85%;
+
+    margin:30px auto;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+
+
+table th{
+
+    background:#35453b;
+
+    color:white;
+
+    padding:8px;
+
+    font-size:15px;
+
+    height:35px;
+
+}
+
+
+
+table td{
+
+    padding:5px 8px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ddd;
+
+    font-size:14px;
+
+    height:35px;
+
+}
+
+
+
+table tr:hover{
+
+    background:#edf4ec;
+
+}
+
+
+
+/* Remove card dos formulários dentro da tabela */
+
+table form{
+
+    margin:0;
+
+    padding:0;
+
+    background:none;
+
+    width:auto;
+
+    box-shadow:none;
+
+}
+
+
+
+/* Botões Alterar e Excluir dentro da tabela */
+
+table button{
+
+    padding:6px 15px;
+
+    font-size:14px;
+
+    border-radius:20px;
+
+}
+
+
+
+table button:hover{
+
+    background:#35453b;
+
+}
+
+
+
+/* Responsividade */
+
+@media(max-width:768px){
+
+
+    form[name="cadastro"]:not(table form){
+
+        width:90%;
+
+        padding:20px;
+
+    }
+
+
+    label{
+
+        width:100%;
+
+        margin-bottom:8px;
+
+    }
+
+
+    input[type="text"],
+    input[type="number"],
+    textarea{
+
+        width:100%;
+
+    }
+
+
+    table{
+
+        width:95%;
+
+        font-size:13px;
+
+    }
+
+
+    h1{
+
+        font-size:35px;
+
+    }
+
+}

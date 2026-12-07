@@ -1,0 +1,80 @@
+
+html, body { 
+    width: 100%; 
+    height: 100%; 
+    margin: 0; 
+    padding: 0; 
+    overflow: hidden;
+
+    background-image: url("../img/indexF.png"); 
+    background-repeat: no-repeat; 
+    background-position: center; 
+    background-size: cover;
+
+    min-height: 100vh; 
+    color: #35453b; 
+} 
+ 
+.i1 { 
+    
+} 
+ 
+.teste { 
+    width: 45%; 
+    margin-left: auto; 
+    margin-right: 8%; 
+    padding-top: 30%; 
+} 
+ 
+p { 
+    font-size: 30px; 
+    line-height: 1.4; 
+    margin: 0; 
+} 
+ 
+/* BOTÃO CIRCULAR */ 
+.btn { 
+    position: fixed; 
+    bottom: 30px; 
+    right: 30px; 
+    width: 70px; 
+    height: 70px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    border-radius: 50%; 
+    background: #4b8b69; 
+    box-shadow: 0 4px 10px rgba(0,0,0,.3); 
+    padding: 0; 
+} 
+ 
+.btn img { 
+    width: 38px; 
+    height: auto; 
+} 
+ 
+
+.botao-inicio {
+    position: fixed !important;
+    right: 8% !important;
+    bottom: 70px !important;
+    width: 220px;
+    height: 70px;
+    font-size: 28px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background: #1c8c58;
+    color: white;
+    border-radius: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.20);
+    text-decoration: none;
+    z-index: 10;
+}
+
+.botao-inicio:hover {
+    background: #166f46;
+    color: white;
+}
